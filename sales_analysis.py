@@ -153,7 +153,7 @@ plt.xticks(rotation=45, ha="right")
 plt.tight_layout()  
 plt.show()
 
-discount_profit = df.groupby("Discount")["Profit"].sum()
+discount_profit = df.groupby("Discount")["Profit"].mean()
 print("\nAverage Profit by discount:")
 print(discount_profit)
 
