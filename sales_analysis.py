@@ -75,7 +75,7 @@ plt.xticks(rotation = 0)
 
 plt.tight_layout()
 plt.show()
-plt.savefig("monthly_sales_trend.png",dpi =300,bbox_inches ="tight")
+
 
 
 #profit by product category
@@ -153,7 +153,7 @@ plt.xticks(rotation=45, ha="right")
 plt.tight_layout()  
 plt.show()
 
-discount_profit = df.groupby("Profit")["Profit"].sum()
+discount_profit = df.groupby("Discount")["Profit"].sum()
 print("\nAverage Profit by discount:")
 print(discount_profit)
 

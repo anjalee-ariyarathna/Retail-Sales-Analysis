@@ -1,19 +1,19 @@
-#Retail Sales Analysis Project
+# Retail Sales Analysis Project
 
-##Project Overview
+## Project Overview
 
 This project focuses on analyzing retail sales data using python.
-The main objectives is to identify sales trends , profit patterns , product performance aand cusotmer purchasing behavior.
+The main objectives is to identify sales trends , profit patterns , product performance aand customer purchasing behavior.
 
-##Tools and Technologies
+## Tools and Technologies
 
--Python
--Pandas
--Numpy
--Matplotlib
--Seaborn 
+- Python
+- Pandas
+- Numpy
+- Matplotlib
+- Seaborn 
 
-##Project Tasks
+## Project Tasks
 
 -Data Loading
 -Data Cleaning
@@ -29,13 +29,13 @@ The main objectives is to identify sales trends , profit patterns , product perf
 -Data Visualization
 
 
-##Conclusion.
+## Conclusion.
 
 
-This project helped me develop practical skills in Python-based data analysis.I learned how to clean,analyze,summarize, and visualize retail sales data using PythonLibraries.The project improved mu understanding of Exploratory Data Analysis (EDA) and business data interpretation.
+This project helped me develop practical skills in Python-based data analysis.I learned how to clean,analyze,summarize, and visualize retail sales data using PythonLibraries.The project improved me understanding of Exploratory Data Analysis (EDA) and business data interpretation.
 
 
-##Skills Demonstrated
+## Skills Demonstrated
 
 1.Python Programming
 2.Data Cleaning
@@ -46,29 +46,29 @@ This project helped me develop practical skills in Python-based data analysis.I 
 7.Business Insights
 
 
-##Project Visualization.
+## Project Visualization.
 
 1.Sales by Product  Category.
-[Sales by Product Category](Sales_By_Product_Category.png)
+![Sales by Product Category](Sales_By_Product_Category.png)
 
 2.Profit by Product Category.
-[Profit by Product Category](Profit_By_Product_Category.png)
+![Profit by Product Category](Profit_By_Product_Category.png)
 
 3.Monthly Sales Trend
-[Monthly Sales Trend](Monthly_sales_Trend_.png)
+![Monthly Sales Trend](Monthly_sales_Trend_.png)
 
 4.Sales by Region
-[Sales By Region](Sales_By_Region.png)
+![Sales By Region](Sales_By_Region.png)
 
 5.Top 10 Products by sale
-[Top 10 Products By Sales](Top10_Products_By_Sale.png)
+![Top 10 Products By Sales](Top10_Products_By_Sale.png)
 
 6.Average Profit By Discount
-[Average Profit By Discount](Average_Profit_By_Discount.png)
+![Average Profit By Discount](Average_Profit_By_Discount.png)
 
 7.Sales VS Profit Analysis
-[Sales vs Profit Anaysis](Sales_VS_Profit_Analysis.png)
+![Sales vs Profit Anaysis](Sales_VS_Profit_Analysis.png)
 
 
 8.Sales Data Correlation Heatmap
-[Sales Data Correlation Heatmap](Sales_Data_Correlation_Heatmap.png)
+![Sales Data Correlation Heatmap](Sales_Data_Correlation_Heatmap.png)
