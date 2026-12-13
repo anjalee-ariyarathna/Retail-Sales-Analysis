@@ -44,3 +44,31 @@ This project helped me develop practical skills in Python-based data analysis.I 
 5.Data Visualization
 6.Statistical Analysis
 7.Business Insights
+
+
+##Project Visualization.
+
+1.Sales by Product  Category.
+[Sales by Product Category](Sales_By_Product_Category.png)
+
+2.Profit by Product Category.
+[Profit by Product Category](Profit_By_Product_Category.png)
+
+3.Monthly Sales Trend
+[Monthly Sales Trend](monthly_sales_trend.png)
+
+4.Sales by Region
+[Sales By Region](Sales_By_Region.png)
+
+5.Top 10 Products by sale
+[Top 10 Products By Sales](Top10_Products_By_Sale.png)
+
+6.Average Profit By Discount
+[Average Profit By Discount](Average_Profit_By_Discount.png)
+
+7.Sales VS Profit Analysis
+[Sales vs Profit Anaysis](Sales_VS_Profit_Analysis.png)
+
+
+8.Sales Data Correlation Heatmap
+[Sales Data Correlation Heatmap](Sales_Data_Correlation_Heatmap.png)

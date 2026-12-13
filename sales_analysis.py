@@ -75,6 +75,7 @@ plt.xticks(rotation = 0)
 
 plt.tight_layout()
 plt.show()
+plt.savefig("monthly_sales_trend.png",dpi =300,bbox_inches ="tight")
 
 
 #profit by product category
@@ -172,7 +173,7 @@ plt.show()
 plt.figure(figsize=(10,6))
 plt.scatter(df["Sales"],df["Profit"])
 
-plt.title("Sales Vs Profit Analysy")
+plt.title("Sales Vs Profit Analysis")
 plt.xlabel("Sales")
 plt.ylabel("Profit")
 plt.tight_layout()
