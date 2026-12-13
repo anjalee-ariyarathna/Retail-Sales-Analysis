@@ -72,3 +72,10 @@ This project helped me develop practical skills in Python-based data analysis.I 
 
 8.Sales Data Correlation Heatmap
 ![Sales Data Correlation Heatmap](Sales_Data_Correlation_Heatmap.png)
+
+
+
+## Key Findings
+
+- Discounts of 30% or more lose money on average, so large discounts should be reviewed.
+- Furniture has about $742,000 in sales but only $18,000 profit, so its pricing needs attention.
