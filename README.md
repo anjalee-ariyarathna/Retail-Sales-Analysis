@@ -55,7 +55,7 @@ This project helped me develop practical skills in Python-based data analysis.I 
 [Profit by Product Category](Profit_By_Product_Category.png)
 
 3.Monthly Sales Trend
-[Monthly Sales Trend](monthly_sales_trend.png)
+[Monthly Sales Trend](Monthly_sales_Trend_.png)
 
 4.Sales by Region
 [Sales By Region](Sales_By_Region.png)
